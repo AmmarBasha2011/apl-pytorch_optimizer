@@ -1,0 +1,20 @@
+{
+  "name": "pytorch_optimizer",
+  "package": "pytorch_optimizer",
+  "version": "1.0.0",
+  "title": "مكتبة pytorch_optimizer — مكتبة pytorch_optimizer للغة APL للغة APL",
+  "description": "مكتبة pytorch_optimizer للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_optimizer.",
+  "entry": "pytorch_optimizer_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytorch_optimizer"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytorch_optimizer"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytorch_optimizer"
+}
