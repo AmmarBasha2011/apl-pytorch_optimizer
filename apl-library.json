@@ -3,7 +3,7 @@
  "package": "pytorch_optimizer",
  "version": "1.0.0",
  "title": "مكتبة pytorch_optimizer للغة APL",
- "description": "مكتبة pytorch_optimizer للغة APL. كلمات عربية للغة APL تلف حزمة pytorch_optimizer.",
+ "description": "محسّنات وجدولة معدّل التعلّم بأسماء عربية: الخوارزميات ودوال الهدف.",
  "entry": "pytorch_optimizer_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
